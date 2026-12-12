@@ -1,0 +1,3 @@
+[submodule "vendor/ecc"]
+	path = vendor/ecc
+	url = https://github.com/affaan-m/ECC.git

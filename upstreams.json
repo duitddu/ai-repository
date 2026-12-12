@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "description": "Upstream source manifest for Tier 2 vendor skills and bridged ECC assets.",
+  "upstreams": {
+    "ecc": {
+      "type": "git-submodule",
+      "path": "vendor/ecc",
+      "repository": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "updateCommand": "git submodule update --remote vendor/ecc && python3 scripts/sync-ecc-bridge.py",
+      "activeSkills": [
+        "android-clean-architecture",
+        "kotlin-coroutines-flows",
+        "kotlin-testing",
+        "kotlin-patterns",
+        "swiftui-patterns",
+        "swift-concurrency-6-2",
+        "swift-actor-persistence",
+        "swift-protocol-di-testing",
+        "liquid-glass-design",
+        "ios-icon-gen",
+        "typescript-patterns",
+        "api-design",
+        "security-review",
+        "tdd-workflow",
+        "git-workflow",
+        "market-research",
+        "marketing-campaign"
+      ],
+      "bridgedPlugin": "plugins/ecc-curated"
+    },
+    "google-android": {
+      "type": "curated-vendor-copy",
+      "path": "vendor/google-android",
+      "repository": "https://github.com/android/android-dev-skills",
+      "license": "vendor/google-android/LICENSE.txt",
+      "notes": "Flattened 1-level copies of selected Google Android official skills; unused skills pruned or archived.",
+      "activeSkills": [
+        "adaptive",
+        "agp-9-upgrade",
+        "android-cli",
+        "edge-to-edge",
+        "navigation-3",
+        "r8-analyzer",
+        "testing-setup"
+      ]
+    },
+    "revenuecat": {
+      "type": "curated-vendor-copy",
+      "path": "vendor/revenuecat",
+      "repository": "https://github.com/RevenueCat/agent-skills",
+      "notes": "RevenueCat SDK, Paywall, Purchase Flow, Ad Tracking, Webhooks, and Troubleshooting skills.",
+      "activeSkills": [
+        "integrate-revenuecat",
+        "revenuecat-ad-tracking",
+        "revenuecat-entitlements-gate",
+        "revenuecat-paywall",
+        "revenuecat-purchase-flow",
+        "revenuecat-troubleshoot",
+        "revenuecat-webhooks"
+      ]
+    },
+    "google-mobile-ads": {
+      "type": "curated-vendor-copy",
+      "path": "vendor/google-mobile-ads",
+      "repository": "https://github.com/googleads/google-mobile-ads-agent-skills",
+      "notes": "Google Mobile Ads (AdMob) SDK integration and validation skills.",
+      "activeSkills": [
+        "google-mobile-ads-get-started",
+        "google-mobile-ads-banner",
+        "google-mobile-ads-interstitial",
+        "google-mobile-ads-rewarded",
+        "google-mobile-ads-validate"
+      ]
+    }
+  }
+}

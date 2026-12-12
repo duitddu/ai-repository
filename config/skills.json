@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "path": "~/Dev/ai-repository/vendor/ecc/skills",
+      "include_only": [
+        "android-clean-architecture",
+        "kotlin-coroutines-flows",
+        "kotlin-testing",
+        "kotlin-patterns",
+        "swiftui-patterns",
+        "swift-concurrency-6-2",
+        "swift-actor-persistence",
+        "swift-protocol-di-testing",
+        "liquid-glass-design",
+        "ios-icon-gen",
+        "typescript-patterns",
+        "api-design",
+        "security-review",
+        "tdd-workflow",
+        "git-workflow",
+        "market-research",
+        "marketing-campaign"
+      ]
+    },
+    {
+      "path": "~/Dev/ai-repository/vendor/google-android"
+    },
+    {
+      "path": "~/Dev/ai-repository/vendor/revenuecat"
+    },
+    {
+      "path": "~/Dev/ai-repository/vendor/google-mobile-ads"
+    }
+  ]
+}

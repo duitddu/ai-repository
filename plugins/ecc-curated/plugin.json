@@ -1,0 +1,6 @@
+{
+  "name": "ecc-curated",
+  "displayName": "ECC Curated (Agents & Glob Rules)",
+  "version": "1.0.0",
+  "description": "Antigravity-adapted bridge of curated agents and language glob rules from vendor/ecc."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "mobile-standards",
+  "displayName": "Mobile Engineering Standards (Android, iOS & Monetization)",
+  "version": "1.0.0",
+  "description": "Team-owned engineering standards and guardrails for Android (Kotlin/Compose), iOS (Swift/SwiftUI), RevenueCat, AdMob, and Firebase."
+}

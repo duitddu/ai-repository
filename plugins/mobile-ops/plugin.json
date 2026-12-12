@@ -1,0 +1,6 @@
+{
+  "name": "mobile-ops",
+  "displayName": "Mobile Ops (Firebase Push/Analytics, Monetization Strategy & ASO)",
+  "version": "1.0.0",
+  "description": "Firebase mobile essentials (FCM + Cloudflare Workers Web Crypto sender, Analytics, dev/release separation) alongside curated monetization, ASO, and launch playbooks."
+}

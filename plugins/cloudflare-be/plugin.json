@@ -1,0 +1,6 @@
+{
+  "name": "cloudflare-be",
+  "displayName": "Cloudflare Production Backend (Workers + D1 + R2 + Hono)",
+  "version": "1.0.0",
+  "description": "Opinionated production architecture, cold-start optimization, D1 pipelining, and Web Crypto R2/FCM patterns for Cloudflare Workers backends."
+}
