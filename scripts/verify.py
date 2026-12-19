@@ -130,7 +130,7 @@ def main() -> int:
     if tier2_count != 36:
         errors.append(f"Expected 36 Tier 2 skills from config/skills.json, found {tier2_count}")
 
-    # 3. Check owned plugin skills (expected: 8)
+    # 3. Check owned plugin skills (expected: 9)
     owned_count = 0
     for plugin_name in EXPECTED_SYMLINKS:
         pdir = REPO_ROOT / "plugins" / plugin_name
@@ -147,8 +147,8 @@ def main() -> int:
                         owned_count += 1
                         record_skill(smd, f"owned:{plugin_name}")
 
-    if owned_count != 8:
-        errors.append(f"Expected 8 owned plugin skills, found {owned_count}")
+    if owned_count != 9:
+        errors.append(f"Expected 9 owned plugin skills, found {owned_count}")
 
     # 4. Check official plugins for duplicate names (if readable)
     official_counts: dict[str, int] = {}
